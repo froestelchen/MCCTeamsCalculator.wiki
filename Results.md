@@ -28,3 +28,10 @@ The numbers of the second round were as follows:
 `8640/24 = 360` for the 8546-teams  
 `5112/24 = 213` for the 9280-teams  
 These teams also had no one contestant that was present in every single teamup. We can therefore once more not exclude any combination.
+## MCC13 Round
+During this round it was assumed that the only contestants were the ones present during MCC13.
+### Initial Results
+After striking out a majority of the contestors the numbers fell by a lot:  
+`648/24 = 27` for the 8546-teams  
+`552/24 = 23` for the 9280-teams  
+These teams unfortunately also do not have a shared contestant.

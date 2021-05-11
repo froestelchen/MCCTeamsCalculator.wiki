@@ -1,7 +1,22 @@
+## First Round
+During this course of calculations all contestors of prior MCCs were considered for the calculations. The only teams calculaten were the ones whose scores we had confirmed by Scott.
+### Initial Results
 The calculation for the smallest number we were provided (8546) came up with 12648 possible combinations of contestants. Since the calculation for this includes every possible order, each possible teams is included 24 times.  
 `12648/24=527`  
 This leaves us with a total of 527 possible combinations for a 8546-point-team.  
   
 The calculation for the highest provided number, 9280, came back with 6648 possible combinations.  
 `6648/24=277`  
-There are currently 277 possible 9280-point-teams.
+There are currently 277 possible 9280-point-teams.  
+
+### Further Inspection
+If there is a person within the 8546-teams, that is in every single team, all 9280-teams that include them can be discarded. The same is true for any person that is present in every 9280-team.  
+Unfortunately, there exist at least two 8646-teams that are completely different. Two teams are provided to prove this observation:
+* Wolv RyGuyRocky Tubbo Dream
+* Yammy Tommy Sapnap Fundy  
+  
+The same is true for the 9280-teams:
+* Wolv Technoblade Rafessor JeromeASF
+* Yammy WilburSoot Philza Iskall  
+  
+Since no team has a competitor that is required for the making of that team, no combination can be excluded.
